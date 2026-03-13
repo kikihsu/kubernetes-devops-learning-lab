@@ -1,0 +1,9 @@
+replicaCount: 3
+
+image:
+  repository: flask-k8s-app
+  tag: latest
+
+service:
+  type: ClusterIP
+  port: 80
